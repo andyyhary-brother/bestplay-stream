@@ -25,7 +25,9 @@ jobs:
           gradle-version: '9.3.1'
 
       - name: Bangun File APK
-        run: gradle assembleDebug
+        run: |
+          touch .env.example
+          gradle assembleDebug
 
       - name: Simpan File APK
         uses: actions/upload-artifact@v4
