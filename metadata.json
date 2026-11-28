@@ -1,0 +1,6 @@
+{
+  "name": "PlayLink OTT",
+  "description": "Pemutar media OTT & link streaming untuk M3U, HLS/DASH, MP4, dan portal web seperti bestplay.my.id",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
