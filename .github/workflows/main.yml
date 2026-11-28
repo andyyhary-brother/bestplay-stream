@@ -22,7 +22,7 @@ jobs:
       - name: Bangun APK dengan Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: wrapper
+          gradle-version: '8.7'
           arguments: assembleDebug
 
       - name: Simpan File APK
